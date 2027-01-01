@@ -1,0 +1,6 @@
+{
+  "name": "Kali Gemini Workbench",
+  "description": "أداة متكاملة لتثبيت وتشغيل مساعد جمناي على نظام كالي لينكس مع مساعد طرفية مباشر ومكتبة أوامر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

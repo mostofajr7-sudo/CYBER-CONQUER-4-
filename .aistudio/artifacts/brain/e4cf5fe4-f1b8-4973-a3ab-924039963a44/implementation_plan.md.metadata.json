@@ -1,0 +1,6 @@
+{
+  "summary":  "Implementation plan for the upgraded Kali Linux ask CLI script featuring file/log analysis (-f), interactive multi-turn chat (-i), Markdown report export (--save), clipboard copy (-c), manual confirmation before command execution (--run), dual-key failover, and model selection.",
+  "updatedAt":  "2026-11-22T15:23:20.121896090Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
